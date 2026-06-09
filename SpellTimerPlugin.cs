@@ -40,7 +40,7 @@ public sealed class SpellTimerPlugin : IGeniePlugin
     // ── Identity / metadata ────────────────────────────────────────────────────
     public string Id             => "genie.spelltimer";
     public string Name           => "Spell Timer";
-    public string Version        => "1.0";
+    public string Version        => "2.0";
     public string Author         => "Original by UFTimmy (ported to Genie 5)";
     public string Description     => "Exposes the Active Spells window as $SpellTimer.* script variables and a dock panel.";
     public string MinHostVersion => "5.0.0";

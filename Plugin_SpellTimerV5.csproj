@@ -12,7 +12,7 @@
     <LangVersion>latest</LangVersion>
     <RootNamespace>Genie.Plugins.SpellTimer</RootNamespace>
     <AssemblyName>Plugin_SpellTimerV5</AssemblyName>
-    <Version>1.0.0</Version>
+    <Version>2.0.0</Version>
   </PropertyGroup>
 
   <ItemGroup>
